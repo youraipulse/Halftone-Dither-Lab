@@ -1,0 +1,25 @@
+{
+  "name": "halftone-dither-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Turn any image into halftone, dither or ASCII art in your browser. Real-time WebGL2, fully offline, no uploads.",
+  "keywords": [
+    "halftone",
+    "dithering",
+    "ascii-art",
+    "webgl2",
+    "image-processing"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

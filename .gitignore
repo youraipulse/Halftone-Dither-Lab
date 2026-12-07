@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.claude/
+
+# Promo media with third-party logos: keep local, do not publish
+demo/
