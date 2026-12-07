@@ -6,17 +6,17 @@ Everything runs on your machine. There is no server, no account, no analytics an
 
 Made by **AI Pulse**.
 
-![Error diffusion with the CGA palette](docs/images/diffusion.png)
+![Error diffusion with the CGA palette](docs/images/diffusion-v2.png)
 
 ## Screenshots
 
 | Halftone, CMYK misprint | Compare with the original |
 | --- | --- |
-| ![Halftone CMYK](docs/images/halftone.png) | ![Compare split](docs/images/compare.png) |
+| ![Halftone CMYK](docs/images/halftone-v2.png) | ![Compare split](docs/images/compare-v2.png) |
 | **Ordered dither, CGA palette** | **ASCII, Terminal preset** |
-| ![Ordered dither](docs/images/ordered.png) | ![ASCII](docs/images/ascii.png) |
+| ![Ordered dither](docs/images/ordered-v2.png) | ![ASCII](docs/images/ascii-v2.png) |
 | **Error diffusion, Atkinson 1-bit** | **Export options** |
-| ![Bitmap poster](docs/images/bitmap-poster.png) | ![Export options](docs/images/export.png) |
+| ![Bitmap poster](docs/images/bitmap-poster-v2.png) | ![Export options](docs/images/export-v2.png) |
 
 ## Features
 
