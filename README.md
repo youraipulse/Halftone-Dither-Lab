@@ -6,17 +6,17 @@ Everything runs on your machine. There is no server, no account, no analytics an
 
 Made by **AI Pulse**.
 
-![Error diffusion in Atkinson 1-bit](docs/images/diffusion.png)
+![Error diffusion with the CGA palette](docs/images/diffusion.png)
 
 ## Screenshots
 
 | Halftone, CMYK misprint | Compare with the original |
 | --- | --- |
 | ![Halftone CMYK](docs/images/halftone.png) | ![Compare split](docs/images/compare.png) |
-| **Ordered dither, Game Boy palette** | **ASCII, Terminal preset** |
+| **Ordered dither, CGA palette** | **ASCII, Terminal preset** |
 | ![Ordered dither](docs/images/ordered.png) | ![ASCII](docs/images/ascii.png) |
-
-![Export options](docs/images/export.png)
+| **Error diffusion, Atkinson 1-bit** | **Export options** |
+| ![Bitmap poster](docs/images/bitmap-poster.png) | ![Export options](docs/images/export.png) |
 
 ## Features
 
@@ -93,6 +93,6 @@ PNG, JPEG, WebP and GIF (first frame). Photo orientation from EXIF is respected.
 
 - Code: MIT, see [LICENSE](LICENSE).
 - [DM Sans](https://github.com/googlefonts/dm-fonts) by The DM Sans Project Authors, SIL Open Font License 1.1. A Latin subset is bundled in `src/fonts/`, with the licence in [src/fonts/OFL.txt](src/fonts/OFL.txt).
-- The blue-noise matrix and the sample image are generated in code. No third-party images are bundled.
-- The screenshots above were made with the built-in sample image.
+- The blue-noise matrix and the sample image are generated in code. The app itself bundles no third-party images.
+- The screenshots show third-party logos only to demonstrate the tool. All trademarks belong to their owners, and this project is not affiliated with or endorsed by them.
 - Built with [Vite](https://vitejs.dev/) (MIT), used for development only.
